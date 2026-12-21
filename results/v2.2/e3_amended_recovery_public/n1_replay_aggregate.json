@@ -1,0 +1,11 @@
+{
+  "cohort": "turner_e3_amended_raw",
+  "label": "v2.0_amended_evaluation",
+  "n1_replay": {
+    "checks": {
+      "all_passed": true
+    },
+    "label": "v2.0_amended_evaluation"
+  },
+  "privacy_evidence": "public_disclosure_audit.json"
+}

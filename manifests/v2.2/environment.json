@@ -1,0 +1,15 @@
+{
+  "11a_sha256": "dada10c457ac3ed4c727de0d1b36d1607da705a286dd06a680115f7c8bc753f9",
+  "assertions_enabled": true,
+  "dependency_search_path": "<python-site-packages>",
+  "numpy": "2.4.6",
+  "phase3_v22_core_sha256": "498a242c4a2a7efa853056f27064097d53ef078849aa8deb5cd9b8d74c81225e",
+  "python": "3.14.3",
+  "run6_sha256": "193a9db76db48e4203fcc59d2bc010252146d2b416ce8342ba11b77fbd44b5fb",
+  "sap_v22_sha256": "3893391e2448148b69b4ddff0ed98e814d7dccd0a5de6814cdec8832fe7e5481",
+  "scikit_learn": "1.9.1",
+  "scipy": "1.18.0",
+  "scipy_user_site_added": "<python-site-packages>",
+  "synthetic_mode": false,
+  "v22_guarded_io_sha256": "e19b2ce1e1431aa7b5770c520f995237de161cc4fc7ab7069d0ce9c45fa473ab"
+}

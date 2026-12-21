@@ -1,0 +1,51 @@
+# RELEASE GUARD: Do not publish to PyPI, create releases, or push to remote without final maintainer approval.
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tb-triage-guardrail"
+version = "0.1.0"
+description = "Zero-dependency single-sample (N=1) active tuberculosis blood-transcriptomic triage and WHO-TPP grey-zone abstention CLI"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Yingkun Huang", email = "HuangYingkun0822@wmu.edu.cn"},
+]
+keywords = ["tuberculosis", "transcriptomics", "triage", "single-sample", "grey-zone", "abstention"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/AnAcretiondisk9986/tb-triage-guardrail"
+Repository = "https://github.com/AnAcretiondisk9986/tb-triage-guardrail"
+Issues = "https://github.com/AnAcretiondisk9986/tb-triage-guardrail/issues"
+
+[project.optional-dependencies]
+dev = [
+  "numpy>=2.0",
+  "pandas>=2.0",
+  "scipy>=1.14",
+  "scikit-learn>=1.5",
+  "matplotlib>=3.8",
+  "openpyxl>=3.1",
+]
+
+[project.scripts]
+tb-triage-guardrail = "tb_triage_guardrail.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

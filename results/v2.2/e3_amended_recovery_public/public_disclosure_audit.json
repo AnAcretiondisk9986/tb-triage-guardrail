@@ -1,0 +1,37 @@
+{
+  "audit_zero_leak": true,
+  "bounds_unique_sensitive_cells": 0,
+  "continuous_metrics_preserved": true,
+  "files_sha256": {
+    "binary_actions_3x2.csv": "68bc70827e8fb9d27eb70458d11b25c55b7ea8c9a2d48b190718dd8e84120834",
+    "dca_fixed_policy.csv": "175b4c4b33a32b8d22b9669812b89453447ee4118ede2c7c6a0d4ac6e1b06d74",
+    "geography_aggregate.csv": "2935f229f3fc08abaa7341c619d483cc9c68b84fd6d02bec23cf7116906544bf",
+    "greyzone_actions_3x2.csv": "b3e1323273acf4d5b7e08d1b8f6e4b8d1d0c76a0528a257cf9b02d7d8a86bea1",
+    "n1_replay_aggregate.json": "316a01035051f01f8211d82b39187a6b98b4a857863c0f73548d99650176764b",
+    "primary_aggregate.csv": "284eee5e948034ddf115e8a865ed706732e8ad26af3fbc63fa1f1885abfc5a9e",
+    "sweeney3_bridge.csv": "c65604f1ff521463b033645d740484352d3c55a50708d1271f88299b5dac503b"
+  },
+  "gate_v24_public_release_ref": "GPT-GATE-v2.4-Public-Release-PASS-SAP-v2.4.2-2026-12-04-item63-msg_bc41e268a3bf-15d-23df4ccb-16b-61ee6340",
+  "gate_v24_sha256": "36036b491dfebffa9d165bba21ff1f8a99acf3448cb3d6903cfdcf9c36ab3adc",
+  "l0_approval_refs": [
+    "item36:e584",
+    "item36:e592",
+    "item36:e602",
+    "item36:e616",
+    "item36:e627",
+    "item36:e645",
+    "item36:e653"
+  ],
+  "monotonic_suppression_only": true,
+  "pre_existing_externally_fixed_protected_denominator_count": 1,
+  "ratio_or_ci_reconstructible_cells": 0,
+  "sap_v24_1_sha256": "734f18224e9d511998486d158b15a8433039b9b6ea736ffb6c380da8725e3df5",
+  "sap_v24_2_sha256": "7a401998e9c0f130fd9c0d2701293396ba71aafe5fd8b1696d3f2bcde6b00d57",
+  "sap_v24_sha256": "a62bd94f286f4e95f0f37ceaa6dfdd5672ba130df07082c04a82a154d23a3c00",
+  "schema": "v2.4.2-public-disclosure-audit-1",
+  "script_15d_sha256": "23df4ccb7d1441292229799a064f9a6481019f792cb7193c9d3327e188b7c455",
+  "script_16b_sha256": "61ee6340af652d24ded7b6c62de5c6b50a7e6eb2813a496d40c8210cd52f19a0",
+  "true_determined_sensitive_cells": 0,
+  "unsuppressed_small_cells": 0,
+  "weighted_dca_bypass_rows": 0
+}

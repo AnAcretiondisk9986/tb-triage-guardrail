@@ -1,0 +1,28 @@
+# Restricted data, raw caches, internal logs, and governance/signature files
+data/raw/
+data/interim/
+data/cache/
+logs/
+governance/
+*.sig
+
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Packaging & build artifacts
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Test & coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/

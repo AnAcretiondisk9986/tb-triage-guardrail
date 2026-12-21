@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "tb-triage-guardrail: Single-sample (N=1) blood-transcriptomic active tuberculosis triage and WHO-TPP grey-zone abstention CLI"
+message: "If you use this software or public verification snapshot, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: Huang
+    given-names: Yingkun
+    email: HuangYingkun0822@wmu.edu.cn
+    affiliation: "Wenzhou Medical University, Wenzhou, Zhejiang 325035, China"
+repository-code: "https://github.com/AnAcretiondisk9986/tb-triage-guardrail"
+url: "https://github.com/AnAcretiondisk9986/tb-triage-guardrail"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-17"
+keywords:
+  - tuberculosis
+  - transcriptomics
+  - triage
+  - single-sample
+  - grey-zone
+  - abstention
+  - WHO-TPP
